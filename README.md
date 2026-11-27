@@ -6,7 +6,11 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Welcome+to+My+GitHub" alt="Typing SVG" /></a>
 
-<p align="left"> <a href="https://twitter.com/mohamedgam7l" target="blank"><img src="https://img.shields.io/twitter/follow/mohamedgam7l?logo=twitter&style=for-the-badge" alt="mohamedgam7l" /></a> </p>
+<p align="left">
+  <a href="https://linkedin.com/in/mohamed-gamal-764577224/" target="blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Gamal-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+</p>
 
 <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/5690231/screenshots/16191500/media/4fbd0ec22f13a3521bb37cc5fe8b1cb3.gif">
 
@@ -17,7 +21,7 @@
 - 📫 How to reach me: **mohamedco851@gmail.com**
   <br>
 - 🏫 From Giza, Egypt.<br>
-- 👩🏻‍💻 Student at Faculty of Computers and Artificial Intelligence - Cairo University.<br>
+- 👩🏻‍💻 Graduated from the Faculty of Computers and Artificial Intelligence - Cairo University.<br>
 - Junior Java Backend Developer | Software Engineer.
 
 <h3 align="left">Connect with me:</h3>
