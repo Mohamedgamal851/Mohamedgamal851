@@ -21,7 +21,7 @@
 - 📫 How to reach me: **mohamedco851@gmail.com**
   <br>
 - 🏫 From Giza, Egypt.<br>
-- 👩🏻‍💻 Graduated from the Faculty of Computers and Artificial Intelligence - Cairo University.<br>
+- 👩🏻‍💻 Graduated from the Faculty of Computers and Artificial Intelligence, Cairo University (FCAI) .<br>
 - Junior Java Backend Developer | Software Engineer.
 
 <h3 align="left">Connect with me:</h3>
